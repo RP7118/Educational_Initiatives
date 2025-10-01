@@ -1,0 +1,20 @@
+Sept 30, 2025 6:50:18 PM com.astronaut.scheduler.Main main
+INFO: Application started.
+Sept 30, 2025 6:50:24 PM com.astronaut.scheduler.Main addTask
+INFO: User initiated 'add task' command.
+Sept 30, 2025 6:50:41 PM com.astronaut.scheduler.Main addTask
+WARNING: Failed to add task due to invalid input: Error: Description cannot be empty.
+Sept 30, 2025 6:50:47 PM com.astronaut.scheduler.Main addTask
+INFO: User initiated 'add task' command.
+Sept 30, 2025 6:51:07 PM com.astronaut.scheduler.Main main
+INFO: Application started.
+Sept 30, 2025 6:51:25 PM com.astronaut.scheduler.Main main
+INFO: Application stopped.
+Oct 01, 2025 5:34:43 PM com.astronaut.scheduler.Main main
+INFO: Application started.
+Oct 01, 2025 5:35:48 PM com.astronaut.scheduler.Main addTask
+WARNING: Failed to add task due to invalid input: Error: Invalid time format. Please use HH:mm.
+Oct 01, 2025 5:37:31 PM com.astronaut.scheduler.Main addTask
+WARNING: Failed to add task due to invalid input: Error: End time must be after start time.
+Oct 01, 2025 5:40:30 PM com.astronaut.scheduler.Main main
+INFO: Application stopped.
